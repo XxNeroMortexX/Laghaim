@@ -6,6 +6,11 @@ The checkout is a collection of Windows Visual Studio projects rather than one u
 
 The legacy client solution is `KR-Client/Laghaim_Client/Laghaim_2010.sln`; its solution configurations include `KP_Release_Game|Win32`, `KP_Debug_Game|Win32`, `TH_Release_Game|Win32`, and `TH_Debug_Game|Win32`. The projects were authored for older Visual C++ toolsets and DirectX SDK headers/libraries. A clean build may require the original supported toolchain. A local incremental VS 2022 build using existing engine objects is not a substitute for a reproducible clean build.
 
+Example commands from the workspace root:
+
+    msbuild KR-Client\Laghaim_Client\Laghaim_2010.sln /p:Configuration=KP_Release_Game /p:Platform=Win32
+    msbuild KR-Server\Laghaim.sln /p:Configuration=Release
+
 The server projects are in `KR-Server/` and `KR-Dev-Server/`; companion utilities are in `KR-Client-Tools/` and `KR-Server-Tools/`. Follow each solution's configuration and deployment assumptions. No workspace-wide test command exists.
 
 Boost 1.66 appears in the client build dependencies. The server and tools also depend on project-specific database/client libraries and legacy support libraries. Third-party packages are intentionally not included in this publication baseline. Obtain each dependency from its official source, review its license, and follow its own build documentation.
