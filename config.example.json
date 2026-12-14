@@ -1,0 +1,285 @@
+{
+    "CLIENT_VERSION":  3004,
+    "SERVER_GROUP_NO":  1,
+    "BILLING_CONNECT":  false,
+    "FGT_FLAG":  false,
+    "ADULT_FLAG":  false,
+    "MATRIX_FLAG":  false,
+    "FREE_LAGRUSH_FLAG":  true,
+    "FREE_LEVEL":  149,
+    "RACE_HIBRIDER_LEVEL":  200,
+    "NOT_ADD_LP":  false,
+    "FREE_BATTLE":  true,
+    "CLIENT_WAIT_TIME":  0,
+    "COMPULSION_SERVER_CRASH":  true,
+    "ITEM_SIZE_CHANGE":  true,
+    "WHOAMI":  true,
+    "NORECIVE":  true,
+    "EXPRATE":  25,
+    "PETEXPRATE":  10,
+    "BILLING_SERVER":  {
+                           "IP":  "localhost",
+                           "PORT":  8888
+                       },
+    "MESSENGER_SERVER":  {
+                             "IP":  "localhost",
+                             "PORT":  4011
+                         },
+    "CONNECTOR_SERVER":  {
+                             "IP":  "localhost",
+                             "PORT":  4015
+                         },
+    "HELPER_SERVER":  {
+                          "IP":  "localhost",
+                          "PORT":  4012
+                      },
+    "PACKETSNIFFING_SERVER":  {
+                                  "IP":  "localhost",
+                                  "PORT":  4018
+                              },
+    "BATTLE_ZONE":  {
+                        "IP":  "localhost",
+                        "PORT":  4021
+                    },
+    "MASTER_DB":  {
+                      "IP":  "localhost",
+                      "PORT":  3306,
+                      "ID":  "CHANGE_ME",
+                      "PW":  "CHANGE_ME",
+                      "DBNAME":  "CHANGE_ME"
+                  },
+    "USER_DB":  {
+                    "IP":  "localhost",
+                    "PORT":  3306,
+                    "ID":  "CHANGE_ME",
+                    "PW":  "CHANGE_ME",
+                    "DBNAME":  "CHANGE_ME"
+                },
+    "CHAR_DB":  {
+                    "IP":  "localhost",
+                    "PORT":  3306,
+                    "ID":  "CHANGE_ME",
+                    "PW":  "CHANGE_ME",
+                    "DBNAME":  "CHANGE_ME"
+                },
+    "DATA_DB":  {
+                    "IP":  "localhost",
+                    "PORT":  3306,
+                    "ID":  "CHANGE_ME",
+                    "PW":  "CHANGE_ME",
+                    "DBNAME":  "CHANGE_ME"
+                },
+    "EVENT_DB":  {
+                     "IP":  "localhost",
+                     "PORT":  3306,
+                     "ID":  "CHANGE_ME",
+                     "PW":  "CHANGE_ME",
+                     "DBNAME":  "CHANGE_ME"
+                 },
+    "ZONE_INFO":  {
+                      "ZONE_0":  [
+                                     [
+                                         "CHANGE_ME",
+                                         4001
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4030
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4003
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4004
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4005
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4006
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4007
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4008
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4009
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4010
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4032
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4033
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4022
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4023
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4024
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4025
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4026
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4027
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4028
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4034
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4029
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4031
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4002
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4035
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         4036
+                                     ]
+                                 ],
+                      "ZONE_1":  [
+                                     [
+                                         "CHANGE_ME",
+                                         5001
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5030
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5003
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5004
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5005
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5006
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5007
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5008
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5009
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5010
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5032
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5033
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5022
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5023
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5024
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5025
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5026
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5027
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5028
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5034
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5029
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5031
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5002
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5035
+                                     ],
+                                     [
+                                         "CHANGE_ME",
+                                         5036
+                                     ]
+                                 ]
+                  }
+}
